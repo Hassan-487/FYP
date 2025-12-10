@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/document-generation/page.js", "app/document-analysis/page.js", "app/ai-qa/page.js", "app/components/SubNavbar.js", "app/components/Navbar.js", "app/components/Footer.js", "app/components/clientlayout.js", "app/page.js", "app/layout.js", "app/register/user/page.js", "app/register/lawyer/page.js", "app/login/page.js", "app/institiutions/page.js", "app/inheritance-calculator/page.js", "app/find-lawyers/page.js"  ],
   "exclude": ["node_modules"]
 }
